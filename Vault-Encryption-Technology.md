@@ -1,0 +1,7 @@
+DBankVault offers you [a totally Secured Encryption Crypto-Vault Services](https://www.digitalbank.capital/digitalbank-crypto-vault).
+
+Individuals and financial institutions can now store and invest in their digital and cryptographic assets in a highly secure and fully guaranteed system, storing their assets more securely than any other bank in the world, while giving account holders full control, privacy, and They can store and invest their digital assets in a highly secure system that guarantees complete anonymity. 
+
+The DigitalBankVault system guarantees lifetime secure access to those you decide to share your account with, including your heirs. Users can access their funds at any time. It does not matter whether the Digital Bank CryptoVault device is lost, stolen, confiscated or lost. The digital bank Vault device is an encryption device for storage security of encryption and does not require any technical skills.
+
+Because crypto wallets are less complicated than using an ATM machine, it is impossible for users to lose money due to mistakes. DigitalBank's CryptoVault is the only private and fully insured way to store CryptoRiches. As an expert in crypto inheritance, working with leading law firms around the world, it provides more privacy than any other form of crypto bank, and all other crypto storage solutions such as hardware wallets, cold storage, software wallets and cryptocurrency exchanges. has full control over the user's money and privacy because it has access to the private key.
