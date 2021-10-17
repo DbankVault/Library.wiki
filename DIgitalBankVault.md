@@ -1,0 +1,6 @@
+**[DigitalBankVault Ltd](https://www.digitalbankvault.com/about-us)** (DBV), established in 2018, is a cyber security company that provides ultra-dense solutions to the blockchain, fintech and telecommunication industries. Rather than traditional crypto wallet vendors, they provide advanced military-grade cryptographic devices to secure crypto funds. The CEO is [Moty Weissbrot](https://www.linkedin.com/in/moty-weissbrot-42bb06162). Cofounder CMO is [KwonTack Lim](https://www.linkedin.com/in/kwontack-lim-teracon/).
+
+
+We supply to our clients Data Vault, Digital Asset Vault, Encryption Communication Machine, Secured Messenger App, etc.  
+
+**[DBV Vault Strategy Consulting](https://dbankvault.wixsite.com/dbv-vault)** is aimed to create its unique, disruptive not only Encryption technology but Vault as well as Secured Communication for those who seek for CyberSecurity with our customization service like Crypto Asset Vault, Digital Asset Storage, Wallet for BTC ETH or Encryption of not Secured Communication Phone also personal Messenger Solution.t advantages Vs. SKY ECC, BlackBerry,Phantom Secure, Encrochat and other 'secure communication devices' 
