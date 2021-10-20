@@ -2,9 +2,9 @@ Here are metadata you can refer to understanding more info. about key words and 
 and definition.
 
 CORE BUSINESS 
-``> DBankVault``
-``> DigitalBankVault Ltd``
-``> DBankVault Strategic Consulting``
+``> [DBankVault](https://dbankvault.wixsite.com/website)``
+``> [DigitalBankVault Ltd](https://www.digitalbankvault.com/about-us)``
+``> [DBankVault Strategic Consulting](https://dbankvault.wixsite.com/dbv-vault)``
 
 
 DBV
