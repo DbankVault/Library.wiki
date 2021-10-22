@@ -6,7 +6,7 @@ It has categorized into two main markets like Encryption Communication and Vault
 * `> * Privacy Security`
 * `> * Data Security`
 
-``Vaul``t is for
+``Vault`` is for
 * `> * Digital Asset `
 * `> * Digital Data`
 
