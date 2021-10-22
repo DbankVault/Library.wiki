@@ -16,6 +16,22 @@
 After completing the TASK given to each group member (refer to the separate document, Bounty Core Contributor 1), it will be paid to the designated wallet one week before the DVault Coin listing.
 
 
+**[Activity Contributor]** DIscord Core Contributors are selected according to their contribution based on the following activities as users who participate in DBankVault's Discord community.
+
+
+[1] Activities like Users who keep participating as Discord Community members for 1 year
+
+[2] Members who post at least once a week or post replies
+
+[3] Members who post at least once a month
+
+[4] Members who post user experiences related to DBank Vault service products
+
+[5] Members attaching the DBnak Vault hashtag to YouTube and uploading user experience related posts or related videos
+
+As described above, the Basic activity consists of five types.
+
+
 
 **The DIscord Core Contributor limits that number to a maximum of 100 people.**
 
