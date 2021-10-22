@@ -7,3 +7,14 @@ What is the difference between the bounty program and airdrop?
 ** Can you tell me the route and procedure to receive the airdrop? **
 
 > In the form of receiving before listing, we plan to pay according to the schedule roadmap set by the company as there are many problems with the payment of fees for airdrop and troublesome mass shipment problems.
+
+
+
+
+In order to contribute to DBank Vault's cryptographic security ecosystem, we operate a Bounty Program based on DBV Coin.
+
+Broadly, **two Bounty Programs are executed**,
+
+> * First of all, it's a bounty program for the Discord community.
+
+> * Second, we operate a reward-type bounty program as part of the subscription economy mechanism through DBank Vault service products.
