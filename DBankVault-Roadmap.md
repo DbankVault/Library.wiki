@@ -13,7 +13,7 @@ DBankVault has a certain business development roadmap.
 ``> Enterprise OS Solution Provider``
 ``> unique Vault Services``
  
-2-2. DBankVault Metverse Ecosystem
+2-2. DBankVault Metaverse Ecosystem
 ``> NFT Creation``
 ``> Digital Asset Collection``
 ``> DBV Cryptonomics ``
