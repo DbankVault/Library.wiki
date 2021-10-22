@@ -27,7 +27,7 @@ After completing the TASK given to each group member (refer to the separate docu
 
 [4] Members who post user experiences related to DBank Vault service products
 
-[5] Members attaching the DBnak Vault hashtag to YouTube and uploading user experience related posts or related videos
+[5] Members attaching the DBank Vault hashtag to YouTube and uploading user experience related posts or related videos
 
 As described above, the Basic activity consists of five types.
 
