@@ -6,4 +6,6 @@
 
 * > Here is another link for more info. regarding FAQ  https://github.com/DbankVault/FAQ 
 
+* > other link for more info. about DBV-Vault  https://github.com/DbankVault/DBV-Vault/wiki 
+
  
